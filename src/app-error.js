@@ -105,7 +105,7 @@ export default (error = Error) =>
         message: this.message,
         value: this.value,
         status: this.errorStatus,
-        type: this.type,
+        type: /** @type {Function|Promise<any>} */ (this.type),
         date: this.date,
         me: this.me
       }

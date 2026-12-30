@@ -27,7 +27,7 @@ describe('Validation Error test', () => {
   it('It should handle invalid error values', () => {
     const error = new ValidationError({
       value: 'test',
-      type: 'string',
+      type: /** @type {any} */ ('string'),
       message: 'Example text'
     })
 

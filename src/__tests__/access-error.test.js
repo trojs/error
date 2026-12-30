@@ -27,7 +27,7 @@ describe('Access Error test', () => {
   it('It should handle invalid error values', () => {
     const error = new AccessError({
       value: 'test',
-      type: 'string',
+      type: /** @type {any} */ ('string'),
       message: 'Example text'
     })
 

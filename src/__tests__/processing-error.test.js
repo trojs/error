@@ -27,7 +27,7 @@ describe('Processing Error test', () => {
   it('It should handle invalid error values', () => {
     const error = new ProcessingError({
       value: 'test',
-      type: 'string',
+      type: /** @type {any} */ ('string'),
       message: 'Example text'
     })
 
