@@ -21,9 +21,7 @@ describe('Rate limit Error test', () => {
     assert.deepEqual(error.status, 429)
     assert.deepEqual(error.type, String)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('RateLimitError: Example text'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('RateLimitError: Example text'), true)
   })
 
   it('It should handle invalid error values', () => {
@@ -46,8 +44,6 @@ describe('Rate limit Error test', () => {
     assert.deepEqual(error.status, 500)
     assert.deepEqual(error.type, Error)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('RateLimitError: Invalid error'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('RateLimitError: Invalid error'), true)
   })
 })
