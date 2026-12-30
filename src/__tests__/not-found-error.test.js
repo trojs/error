@@ -27,7 +27,7 @@ describe('Not Found Error test', () => {
   it('It should handle invalid error values', () => {
     const error = new NotFoundError({
       value: 'test',
-      type: 'string',
+      type: /** @type {any} */ ('string'),
       message: 'Example text'
     })
 

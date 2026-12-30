@@ -27,7 +27,7 @@ describe('Response Error test', () => {
   it('It should handle invalid error values', () => {
     const error = new ResponseError({
       value: 'test',
-      type: 'string',
+      type: /** @type {any} */ ('string'),
       message: 'Example text'
     })
 
