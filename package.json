@@ -12,9 +12,9 @@
         "lint:report": "eslint src/*.js -f json -o report.json",
         "lint:fix": "eslint --fix",
         "lint:types": "tsc --noEmit --project tsconfig.json --skipLibCheck",
-        "generate:types": "rm -rf ./types && tsc --skipLibCheck --declaration --allowJs --emitDeclarationOnly --outDir ./types ./src/index.js",
+        "generate:types": "rm -rf ./types && tsc --ignoreConfig --strict false --module nodenext --skipLibCheck --declaration --allowJs --emitDeclarationOnly --outDir ./types ./src/index.js",
         "test": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
-        "cpd": "node_modules/jscpd/bin/jscpd src",
+        "cpd": "jscpd src",
         "vulnerabilities": "npm audit --only=prod"
     },
     "type": "module",
@@ -40,7 +40,7 @@
     "source": "./src/index.js",
     "module": "./src/index.js",
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "@types/node": "^26.0.0",
         "eslint": "^10.0.0",
         "globals": "^17.0.0",

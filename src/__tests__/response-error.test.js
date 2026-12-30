@@ -21,9 +21,7 @@ describe('Response Error test', () => {
     assert.deepEqual(error.status, 502)
     assert.deepEqual(error.type, String)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('ResponseError: Example text'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('ResponseError: Example text'), true)
   })
 
   it('It should handle invalid error values', () => {
@@ -46,8 +44,6 @@ describe('Response Error test', () => {
     assert.deepEqual(error.status, 500)
     assert.deepEqual(error.type, Error)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('ResponseError: Invalid error'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('ResponseError: Invalid error'), true)
   })
 })

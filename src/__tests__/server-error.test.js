@@ -43,8 +43,6 @@ describe('Server Error test', () => {
     assert.deepEqual(error.status, 500)
     assert.deepEqual(error.type, Error)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('ServerError: Invalid error'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('ServerError: Invalid error'), true)
   })
 })

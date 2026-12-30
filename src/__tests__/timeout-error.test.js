@@ -20,9 +20,7 @@ describe('Timeout Error test', () => {
     assert.deepEqual(error.status, 408)
     assert.deepEqual(error.type, String)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('TimeoutError: Example text'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('TimeoutError: Example text'), true)
   })
 
   it('It should handle invalid error values', () => {
@@ -45,8 +43,6 @@ describe('Timeout Error test', () => {
     assert.deepEqual(error.status, 500)
     assert.deepEqual(error.type, Error)
     assert.deepEqual(error.date.constructor, Date)
-    assert.deepEqual(error.stack.includes('TimeoutError: Invalid error'),
-      true
-    )
+    assert.deepEqual(error.stack.includes('TimeoutError: Invalid error'), true)
   })
 })

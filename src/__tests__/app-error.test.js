@@ -144,9 +144,7 @@ describe('App Error test', () => {
       assert.deepEqual(error.status, 500)
       assert.deepEqual(error.type, String)
       assert.deepEqual(error.date.constructor, Date)
-      assert.deepEqual(error.stack.includes('AppError: Example from one'),
-        true
-      )
+      assert.deepEqual(error.stack.includes('AppError: Example from one'), true)
       assert.deepEqual(error.me, AppError)
     }
   })
@@ -176,9 +174,7 @@ describe('App Error test', () => {
       assert.deepEqual(error.status, 500)
       assert.deepEqual(error.type, String)
       assert.deepEqual(error.date.constructor, Date)
-      assert.deepEqual(error.stack.includes('AppError: Example from four'),
-        true
-      )
+      assert.deepEqual(error.stack.includes('AppError: Example from four'), true)
       assert.deepEqual(error.me, AppError)
     }
   })
